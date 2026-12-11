@@ -1,0 +1,11 @@
+flask>=3.0
+werkzeug>=3.0
+ultralytics>=8.0
+opencv-python>=4.8
+numpy
+pandas
+scikit-image
+scikit-learn
+pillow
+pyyaml
+matplotlib

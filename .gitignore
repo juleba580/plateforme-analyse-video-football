@@ -1,0 +1,24 @@
+# Modèles YOLOv8 (trop lourds, à télécharger : voir README)
+*.pt
+video_analysis/models/
+
+# Vidéos téléversées et comptes utilisateurs (données locales)
+uploads/
+instance/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
